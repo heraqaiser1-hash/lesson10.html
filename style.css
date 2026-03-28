@@ -1,0 +1,16 @@
+h1{
+    color:blueviolet
+}
+a{
+    color:dodgerblue
+}
+
+a:hover{
+    color:black
+}
+ul li:nth-child(2){
+    background-color: aqua;
+}
+ul li::after{
+    content:"+";
+}
